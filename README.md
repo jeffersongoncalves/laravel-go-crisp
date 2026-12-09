@@ -2,6 +2,10 @@
 
 # Laravel Go Crisp
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-crisp?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-crisp/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-crisp/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-crisp/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-crisp?style=flat-square)](LICENSE.md)
+
 [Crisp live chat](https://crisp.chat) for [Laravel for Go](https://go.laravel.com), with its settings stored in the database: change them without a deploy.
 
 Go port of [jeffersongoncalves/laravel-crisp](https://github.com/jeffersongoncalves/laravel-crisp). The settings live in the same `settings` rows (group `crisp`), through [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), so a PHP app and a Go app can share them.
